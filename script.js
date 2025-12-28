@@ -9,6 +9,13 @@ const SKILLS = [
 ];
 
 const PROJECTS = [
+  {
+        title: "My complete Resume",
+        type: "Resume",
+        desc: "Click here to view my complete Resume",
+        tech: ["HTML"],
+        link: "https://www.rudrajadaun.me/resume/"
+    },
     {
         title: "Wisper",
         type: "Flagship / IoT",
@@ -197,4 +204,5 @@ if (moreBtn) {
             window.open('https://www.linkedin.com/in/rudra-jadaun/', '_blank');
         }, 100);
     });
+
 }
