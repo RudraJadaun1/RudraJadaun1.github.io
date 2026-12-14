@@ -14,7 +14,7 @@ const PROJECTS = [
         type: "Resume",
         desc: "Click here to view my complete Resume",
         tech: ["HTML"],
-        link: "https://www.rudrajadaun.me/resume/"
+        link: "https://rudrajadaun1.github.io/resume/"
     },
     {
         title: "Wisper",
@@ -35,49 +35,49 @@ const PROJECTS = [
         type: "Scientific Visualization",
         desc: "Interactive simulation of a black hole's gravitational lensing effect. Uses custom GLSL shaders to bend light based on general relativity.",
         tech: ["Three.js", "GLSL", "Physics"],
-        link: "https://www.rudrajadaun.me/blackhole/"
+        link: "https://rudrajadaun1.github.io/blackhole/"
     },
     {
         title: "Molecular Bonding",
         type: "Physics Engine",
         desc: "A simulation exploring atomic interactions and bonding forces in a browser environment.",
         tech: ["JavaScript", "Physics", "Canvas"],
-        link: "https://www.rudrajadaun.me/bonding/"
+        link: "https://rudrajadaun1.github.io/bonding/"
     },
     {
         title: "HackPad",
         type: "Product Design",
         desc: "Custom mechanical macropad designed in Fusion 360 to streamline workflow. Powered by MicroPython.",
         tech: ["Fusion 360", "MicroPython", "Soldering"],
-        link: "http://github.com/RudraJadaun1/Rudra-s-HackPad"
+        link: "https://github.com/RudraJadaun1/Rudra-s-HackPad"
     },
     {
         title: "Space Simulator",
         type: "WebGL Demo",
         desc: "Browser-based 3D space environment focusing on orbital mechanics and visual scale.",
         tech: ["Three.js", "WebGL"],
-        link: "https://www.rudrajadaun.me/space_simulator/"
+        link: "https://rudrajadaun1.github.io/space_simulator/"
     },
     {
         title: "Questimer",
         type: "EdTech Tool",
         desc: "Study aid combining question timers with Spotify integration for focused exam prep.",
         tech: ["JS", "Spotify API"],
-        link: "https://www.rudrajadaun.me/QuestionTimer/"
+        link: "https://rudrajadaun1.github.io/QuestionTimer/"
     },
     {
         title: "Kanban Board",
         type: "Productivity",
         desc: "A clean, drag-and-drop task management board for organizing personal projects.",
         tech: ["HTML5", "Local Storage"],
-        link: "https://www.rudrajadaun.me/kanban/"
+        link: "https://rudrajadaun1.github.io/kanban/"
     },
     {
         title: "Work To Afford",
         type: "Economic Utility",
         desc: "Calculates the real labor-cost of purchases based on your salary data.",
         tech: ["JavaScript", "Math"],
-        link: "https://www.rudrajadaun.me/worktoafford1/"
+        link: "https://rudrajadaun1.github.io/worktoafford1/"
     }
 ];
 
